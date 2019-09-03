@@ -117,10 +117,180 @@
 如何使用：
 
 * 命令行方式
-   1. 流水线样例配置
+     * 流水线样例配置
+        {
+  "flow":{
+  "name":"test",
+  "uuid":"1234",
+  "checkpoint":"Merge",
+  "stops":[
+  {
+    "uuid":"1111",
+    "name":"XmlParser",
+    "bundle":"cn.piflow.bundle.xml.XmlParser",
+    "properties":{
+        "xmlpath":"hdfs://10.0.86.89:9000/xjzhu/dblp.mini.xml",
+        "rowTag":"phdthesis"
+    }
+  },
+  {
+    "uuid":"2222",
+    "name":"SelectField",
+    "bundle":"cn.piflow.bundle.common.SelectField",
+    "properties":{
+        "schema":"title,author,pages"
+    }
 
-         他```
-fgbds
-          gj,
-          ```
-          `print "hello world"`
+  },
+  {
+    "uuid":"3333",
+    "name":"PutHiveStreaming",
+    "bundle":"cn.piflow.bundle.hive.PutHiveStreaming",
+    "properties":{
+        "database":"sparktest",
+        "table":"dblp_phdthesis"
+    }
+  },
+  {
+    "uuid":"4444",
+    "name":"CsvParser",
+    "bundle":"cn.piflow.bundle.csv.CsvParser",
+    "properties":{
+        "csvPath":"hdfs://10.0.86.89:9000/xjzhu/phdthesis.csv",
+        "header":"false",
+        "delimiter":",",
+        "schema":"title,author,pages"
+    }
+  },
+  {
+    "uuid":"555",
+    "name":"Merge",
+    "bundle":"cn.piflow.bundle.common.Merge",
+    "properties":{
+      "inports":"data1,data2"
+    }
+  },
+  {
+    "uuid":"666",
+    "name":"Fork",
+    "bundle":"cn.piflow.bundle.common.Fork",
+    "properties":{
+      "outports":"out1,out2,out3"
+    }
+  },
+  {
+    "uuid":"777",
+    "name":"JsonSave",
+    "bundle":"cn.piflow.bundle.json.JsonSave",
+    "properties":{
+      "jsonSavePath":"hdfs://10.0.86.89:9000/xjzhu/phdthesis.json"
+    }
+  },
+  {
+    "uuid":"888",
+    "name":"CsvSave",
+    "bundle":"cn.piflow.bundle.csv.CsvSave",
+    "properties":{
+      "csvSavePath":"hdfs://10.0.86.89:9000/xjzhu/phdthesis_result.csv",
+      "header":"true",
+      "delimiter":","
+    }
+  }
+],
+"paths":[
+  {
+    "from":"XmlParser",
+    "outport":"",
+    "inport":"",
+    "to":"SelectField"
+  },
+  {
+    "from":"SelectField",
+    "outport":"",
+    "inport":"data1",
+    "to":"Merge"
+  },
+  {
+    "from":"CsvParser",
+    "outport":"",
+    "inport":"data2",
+    "to":"Merge"
+  },
+  {
+    "from":"Merge",
+    "outport":"",
+    "inport":"",
+    "to":"Fork"
+  },
+  {
+    "from":"Fork",
+    "outport":"out1",
+    "inport":"",
+    "to":"PutHiveStreaming"
+  },
+  {
+    "from":"Fork",
+    "outport":"out2",
+    "inport":"",
+    "to":"JsonSave"
+  },
+  {
+    "from":"Fork",
+    "outport":"out3",
+    "inport":"",
+    "to":"CsvSave"
+  }
+]
+} }
+
+     * 运行命令
+
+        * curl -0 -X POST http://serverIP:serverPort/flow/start -H "Content-type: application/json" -d '你的流水线json配置文件'
+
+* 访问piflow web: 试运行地址 "http://piflow.ml/piflow-web", user/password: admin/admin
+     * 登录 
+![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/piflow-login.png)
+     * 流水线列表 
+![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/piflow-flowlist.png)
+  - 流水线配置
+  ![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/piflow-congfigflow.png)
+  - 流水线资源配置
+  ![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/piflow-resource.png)
+  - 运行流水线
+  ![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/piflow-run.png)
+  - 删除流水线
+  ![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/piflow-delete.png)
+  - 流水线保存模板
+  ![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/piflow-savetemplate.png)
+  - 创建流水线:用户点击创建按钮,需要输入流水线名称及描述信息,同时可设置流水线需要的资源.
+  ![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/piflow-createflows.png)
+  - 配置流水线:用户可通过拖拽方式进行流水线的配置，方式类似visio
+  ![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/piflow-flowconfig.png)
+  - 搜索流水线组件：画布左边栏显示组件组和组件，可按关键字搜索,户选择好组件后可拖至画布中央
+  ![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/piflow-module.png)
+  - 流水线基本信息：画布右侧显示流水线基本信息，包括流水线名称及描述
+  ![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/piflow-message.png)
+  - 流水线配置：画布中央选择任一数据处理组件,右侧显示该数据处理组件的基本信息,包括名称描述,作者等信息.选择AttributeInfo tab,显示该数据处理组件的属性信息,用户可根据实际需求进行配置
+  ![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/piflow-randomconfig.png)
+  - 运行流水线：用户配置好流水线后,可点击运行按钮运行流水线
+  ![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/piflow-runpiflow.png)
+  - 流水线监控：进入流水线监控页面。监控页面会显示整条流水线的执行状况，包括运行状态、执行进度、执行时间等,击具体数据处理组件，显示该数据处理组件的运行状况，包括运行状态、执行时间。
+  ![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/piflow-control.png)
+  - 查看流水线日志
+  ![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/piflow-log.png)
+  - 运行中流水线列表: 已运行流水线会显示在Process List中，包括开始时间、结束时间、进度、状态等。同时可对已运行流水线进行查看，在运行，停止，和删除操作
+  ![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/piflow-processlist.png)
+  - 运行流水线检查点
+  ![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/piflow-runcheckpoint.png)
+  - 创建保存模板
+  ![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/piflow-savetemplates.png)
+  ![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/piflow-savetemplatess.png)
+  - 模板列表
+  ![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/piflow-templatelist.png)
+  - 下载模板：模板会保存成xml文件存放到本地
+  ![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/piflow-download.png)
+  - 上传模板
+  ![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/piflow-upload.png)
+  - 加载模板
+  ![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/piflow-load1.png)
+  ![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/piflow-load2.png)
