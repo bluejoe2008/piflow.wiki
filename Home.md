@@ -1,4 +1,4 @@
-![](https://gitee.com/opensci/piflow/raw/master/doc/piflow-logo2.png)
+![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/piflow-logo2.png)  
 PiFlow是一个简单易用，功能强大的大数据流水线系统。
 
 ## 目录
@@ -31,7 +31,7 @@ PiFlow是一个简单易用，功能强大的大数据流水线系统。
   - 集成了微生物领域的相关算法
 
 ## 架构
-![](https://gitee.com/opensci/piflow/raw/master/doc/architecture.png) 
+![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/architecture.png) 
 ## 要求
 * JDK 1.8
 * Spark-2.11.8
@@ -239,51 +239,51 @@ PiFlow是一个简单易用，功能强大的大数据流水线系统。
 ## 页面展示
 - `登录`:
 
-  ![](https://gitee.com/opensci/piflow/raw/master/doc/piflow-login.png)
+  ![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/piflow-login.png)
   
 - `流水线列表`:
 
-  ![](https://gitee.com/opensci/piflow/raw/master/doc/piflow-flowlist.png)
+  ![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/piflow-flowlist.png)
   
 - `创建流水线`:
 
-  ![](https://gitee.com/opensci/piflow/raw/master/doc/piflow-createflow.png)
+  ![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/piflow-createflow.png)
   
 - `配置流水线`:
 
-  ![](https://gitee.com/opensci/piflow/raw/master/doc/piflow-flowconfig.png)
+  ![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/piflow-flowconfig.png)
   
 - `运行流水线`:
 
-  ![](https://gitee.com/opensci/piflow/raw/master/doc/piflow-loadflow.png)
+  ![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/piflow-loadflow.png)
   
 - `监控流水线`:  
 
-  ![](https://gitee.com/opensci/piflow/raw/master/doc/piflow-monitor.png)
+  ![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/piflow-monitor.png)
 
 - `流水线日志`:
 
-  ![](https://gitee.com/opensci/piflow/raw/master/doc/piflow-log.png)
+  ![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/piflow-log.png)
   
 - `流水线组列表`:  
 
-  ![](https://gitee.com/opensci/piflow/raw/master/doc/piflow-group-list.png)
+  ![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/piflow-group-list.png)
 
 - `配置流水线组`:
 
-  ![](https://gitee.com/opensci/piflow/raw/master/doc/piflow-configure-group.png)
+  ![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/piflow-configure-group.png)
 
 - `监控流水线组`:
 
-  ![](https://gitee.com/opensci/piflow/raw/master/doc/piflow-monitor-group.png)
+  ![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/piflow-monitor-group.png)
 
 - `运行态流水线列表`:
 
-  ![](https://gitee.com/opensci/piflow/raw/master/doc/piflow-processlist.png)
+  ![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/piflow-processlist.png)
   
 - `流水线模板列表`:
 
-  ![](https://gitee.com/opensci/piflow/raw/master/doc/piflow-templatelist.png)
+  ![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/piflow-templatelist.png)
   
   
 ## 联系我们
@@ -292,4 +292,4 @@ PiFlow是一个简单易用，功能强大的大数据流水线系统。
 - WeChat：18910263390  
 - Email: wzs@cnic.cn  
 - QQ Group：1003489545  
-  ![](https://gitee.com/opensci/piflow/raw/master/doc/PiFlowUserGroup.png)
+  ![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/PiFlowUserGroup_QQ.jpeg)
