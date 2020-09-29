@@ -97,9 +97,6 @@ export PATH=$PATH:$SCALA_HOME/bin
 
 ## 1.4 运行
 
-![](http://image-picgo.test.upcdn.net/img/20200602135438.png)
- 
-
 ```
   ./start.sh   
 ```
