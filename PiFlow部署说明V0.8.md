@@ -20,7 +20,7 @@ https://github.com/cas-bigdatalab/piflow/releases/download/v0.8/piflow-server-v0
 
 将piflow-server-v0.8.tar.gz解压，如下图所示：
 
-![](http://image-picgo.test.upcdn.net/img/20200602135412.png)
+![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V0.8/jar_foler.png?raw=true)
 
 1. bin为PiFlow命令行工具；
 
