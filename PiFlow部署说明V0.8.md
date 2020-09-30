@@ -133,7 +133,7 @@ export PATH=$PATH:$SCALA_HOME/bin
 https://github.com/cas-bigdatalab/piflow-web/releases/download/v0.8/piflow-web-v0.8.tar.gz
 
 将piflow-web-v0.8.tar.gz解压，如下图所示：
-![](http://image-picgo.test.upcdn.net/img/20200602135520.png)
+![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V0.8/web_folder.png?raw=true)
 
 解压后内容说明：
 
