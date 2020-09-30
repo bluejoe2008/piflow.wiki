@@ -8,6 +8,15 @@
 
 3.scala 2.11.8
 
+4.需使用的端口包括
+  - 8002: PiFLow Server
+  - 5000: h2db port of PiFlow Server
+  - 6002: PiFlow Web service
+  - 6001: PiFlow web Page access address
+  - 6443: the default https listening port of tomcat
+  - 6080: The default http listening port of tomcat
+  - 6010: AJP listening port
+
 ## 1.2 Release说明
 
 https://github.com/cas-bigdatalab/piflow/releases/tag/v0.8
