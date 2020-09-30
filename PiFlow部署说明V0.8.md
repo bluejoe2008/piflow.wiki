@@ -121,30 +121,32 @@ export PATH=$PATH:$SCALA_HOME/bin
 
 下载安装文件：
 
-https://github.com/cas-bigdatalab/piflow-web/releases/download/v0.7/piflow-web-v0.7.tar.gz
+https://github.com/cas-bigdatalab/piflow-web/releases/download/v0.8/piflow-web-v0.8.tar.gz
 
-将piflow-web-v0.7.tar.gz解压，如下图所示：
+将piflow-web-v0.8.tar.gz解压，如下图所示：
 ![](http://image-picgo.test.upcdn.net/img/20200602135520.png)
 
 解压后内容说明：
 
 (1)、piflow-web.jar 为 piflow-web的启动jar包。
 
-(2)、config.properties为配置文件。
+(2)、tomcat为piflow-web启动前端的容器。
 
-(3)、srart.sh 为启动脚本
+(3)、config.properties为配置文件。
 
-(4)、stop.sh 为停止脚本
+(4)、srart.sh 为启动脚本
 
-(5)、status.sh 为查看状态脚本
+(5)、stop.sh 为停止脚本
 
-(6)、restart.sh 为重启脚本
+(6)、status.sh 为查看状态脚本
 
-(7)、piflowWeb.log 为日志文件
+(7)、restart.sh 为重启脚本
 
-(8)、temp_v0.7.sh 为平滑升级的补丁脚本（不需要执行）
+(8)、piflowWeb.log 为日志文件
 
-(9)、error.log 为平滑升级的补丁脚本的日志文件
+(9)、temp_v0.7.sh 为平滑升级的补丁脚本（不需要执行）
+
+(10)、error.log 为平滑升级的补丁脚本的日志文件
 
  
 
