@@ -249,6 +249,6 @@ logging.level.org.hibernate.SQL=DEBUG
 
  
 
-访问进行登陆注册：http://serverIp:serverPort/piflow-web/
+访问进行登陆注册：http://serverIp:serverPort
 
 ![](http://image-picgo.test.upcdn.net/img/20200602135741.png)
