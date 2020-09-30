@@ -194,7 +194,7 @@ logging.level.org.hibernate.SQL=DEBUG
 
  ```properties
 
-server.port=6001
+server.port=6002
 server.servlet.session.timeout=3600
 
 syspara.interfaceUrlHead=http://10.0.86.191:8002
@@ -249,6 +249,6 @@ logging.level.org.hibernate.SQL=DEBUG
 
  
 
-访问进行登陆注册：http://serverIp:serverPort
+访问进行登陆注册：http://serverIp:6001
 
 ![](http://image-picgo.test.upcdn.net/img/20200602135741.png)
