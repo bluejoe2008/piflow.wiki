@@ -100,9 +100,12 @@ export PATH=$PATH:$SCALA_HOME/bin
 
 ```
 
+配置Spark-env.sh文件，环境根据实际需求进行修改
 
+```
+export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/usr/local/lib64/python3.6/site-packages/jep/
 
- 
+```
 
 ## 1.4 运行
 
