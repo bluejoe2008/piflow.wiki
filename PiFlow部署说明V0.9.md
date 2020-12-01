@@ -104,6 +104,11 @@ export PATH=$PATH:$SPARK_HOME/bin
 export SCALA_HOME=/opt/scala-2.11.8
 export PATH=$PATH:$SCALA_HOME/bin
 
+export PIFLOW_HOME=/data/piflowServer
+export PATH=$PATH:${PIFLOW_HOME}/bin
+
+export DISPLAY=
+
 ```
 
 配置Spark-env.sh文件，环境根据实际需求进行修改
