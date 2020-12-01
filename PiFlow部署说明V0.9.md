@@ -144,9 +144,9 @@ export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/usr/local/lib64/python3.6/site-packages
 
 下载安装文件：
 
-https://github.com/cas-bigdatalab/piflow-web/releases/download/v0.8/piflow-web-v0.8.tar.gz
+https://github.com/cas-bigdatalab/piflow-web/releases/download/v0.9/piflow-web-v0.9.tar.gz
 
-将piflow-web-v0.8.tar.gz解压，如下图所示：  
+将piflow-web-v0.9.tar.gz解压，如下图所示：  
 ![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V0.8/web_folder.png?raw=true)
 
 解压后内容说明：
@@ -178,17 +178,23 @@ https://github.com/cas-bigdatalab/piflow-web/releases/download/v0.8/piflow-web-v
 如果想使用MySQL数据库则使用这份配置文件
 
 ```properties
-server.port=6001
+
+server.port=6002
 server.servlet.session.timeout=3600
 
-syspara.interfaceUrlHead=http://10.0.86.191:8002
+syspara.interfaceUrlHead=http://10.0.90.155:8002
 syspara.isIframe=true
+
+# Total maximum value of uploaded files
+spring.servlet.multipart.max-request-size=512MB
+# Maximum value of a single file
+spring.servlet.multipart.max-file-size=512MB
 
 # data source
 sysParam.datasource.type=mysql
 # MySQL Configuration
 #Configure the connection address of MySQL
-spring.datasource.url = jdbc:mysql://10.0.88.109:3306/piflow_web?useUnicode=true&characterEncoding=UTF-8&useSSL=false&allowMultiQueries=true&autoReconnect=true&failOverReadOnly=false
+spring.datasource.url = jdbc:mysql://10.0.85.81:3306/piflow_web_0.9?useUnicode=true&characterEncoding=UTF-8&useSSL=false&allowMultiQueries=true&autoReconnect=true&failOverReadOnly=false
 #Configure database user name
 spring.datasource.username=root
 #Configuration database password
@@ -200,11 +206,11 @@ spring.datasource.driver-class-name=com.mysql.jdbc.Driver
 spring.flyway.locations=classpath:db/flyway-mysql/
 
 # Log Coordination Standard
-logging.level.org.flywaydb=debug
-logging.level.com.nature.mapper=debug
-logging.level.root=info
-logging.level.org.springframework.security=info
-logging.level.org.hibernate.SQL=DEBUG
+logging.level.org.flywaydb=warn
+logging.level.com.nature.mapper=warn
+logging.level.root=warn
+logging.level.org.springframework.security=warn
+logging.level.org.hibernate.SQL=warn
 
 
 ```
@@ -220,8 +226,13 @@ logging.level.org.hibernate.SQL=DEBUG
 server.port=6002
 server.servlet.session.timeout=3600
 
-syspara.interfaceUrlHead=http://10.0.86.191:8002
+syspara.interfaceUrlHead=http://10.0.90.155:8002
 syspara.isIframe=true
+
+# Total maximum value of uploaded files
+spring.servlet.multipart.max-request-size=512MB
+# Maximum value of a single file
+spring.servlet.multipart.max-file-size=512MB
 
 # data source
 sysParam.datasource.type=h2
@@ -235,23 +246,24 @@ spring.datasource.password=Admin
 #Configure JDBC Driver
 # Can not be configured, according to the URL automatic identification, recommended configuration
 spring.datasource.driver-class-name=org.h2.Driver
-#H2DB web console settings
+##H2DB web console settings
 spring.datasource.platform=h2
 #After this configuration, h2 web consloe can be accessed remotely. Otherwise it can only be accessed locally.
 spring.h2.console.settings.web-allow-others=true
 #With this configuration, you can access h2 web consloe through YOUR_URL / h2. YOUR_URL is the access URL of your program.
 spring.h2.console.path=/h2
-#With this configuration, h2 web consloe will start when the program starts. Of course this is the default. If you #don't want to start h2 web consloe when you start the program, then set it to false.
+#With this configuration, h2 web consloe will start when the program starts. Of course this is the default. If you don't want to start h2 web consloe when you start the program, then set it to false.
 spring.h2.console.enabled=true
 
 spring.flyway.locations=classpath:db/flyway-h2db/
 
+
 # Log Coordination Standard
-logging.level.org.flywaydb=debug
-logging.level.com.nature.mapper=debug
-logging.level.root=info
-logging.level.org.springframework.security=info
-logging.level.org.hibernate.SQL=DEBUG
+logging.level.org.flywaydb=warn
+logging.level.com.nature.mapper=warn
+logging.level.root=warn
+logging.level.org.springframework.security=warn
+logging.level.org.hibernate.SQL=warn
 
  ```
 
