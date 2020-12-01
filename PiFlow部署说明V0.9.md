@@ -19,7 +19,7 @@
 
 ## 1.2 Release说明
 
-https://github.com/cas-bigdatalab/piflow/releases/tag/v0.8
+https://github.com/cas-bigdatalab/piflow/releases/tag/v0.9
 
 ## 1.3安装文件
 
