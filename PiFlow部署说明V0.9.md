@@ -14,8 +14,6 @@
   - 6002: PiFlow Web service
   - 6001: PiFlow web Page access address
   - 6443: the default https listening port of tomcat
-  - 6080: The default http listening port of tomcat
-  - 6010: AJP listening port
 
 ## 1.2 Release说明
 
