@@ -43,7 +43,13 @@ https://github.com/cas-bigdatalab/piflow/releases/download/v0.8/piflow-server-v0
 
 6. start.sh、restart.sh、stop.sh、status.sh为piflowServer启动停止脚本。
 
- 
+7. scala为可编程脚本存放目录
+
+8. sparkJar为spark依赖jar包目录
+
+9. flowFile为流水线及流水线组json存放目录
+
+10. example为流水线及流水线组配置样例
 
 ### 1.3.2 Config.properties配置文件如下;
 
