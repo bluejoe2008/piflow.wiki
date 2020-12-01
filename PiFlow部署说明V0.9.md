@@ -25,9 +25,9 @@ https://github.com/cas-bigdatalab/piflow/releases/tag/v0.9
 
 ### 1.3.1 下载安装文件：
 
-https://github.com/cas-bigdatalab/piflow/releases/download/v0.8/piflow-server-v0.8.tar.gz
+https://github.com/cas-bigdatalab/piflow/releases/download/v0.9/piflow-server-v0.9.tar.gz
 
-将piflow-server-v0.8.tar.gz解压，如下图所示：
+将piflow-server-v0.9.tar.gz解压，如下图所示：
 
 ![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V0.8/jar_foler.png?raw=true)
 
