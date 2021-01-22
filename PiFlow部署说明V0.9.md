@@ -10,7 +10,7 @@
 
 4.需使用的端口包括
   - 8002: PiFLow Server
-  - 5000: h2db port of PiFlow Server
+  - 50002: h2db port of PiFlow Server
   - 6002: PiFlow Web service
   - 6001: PiFlow web Page access address
   - 6443: the default https listening port of tomcat
