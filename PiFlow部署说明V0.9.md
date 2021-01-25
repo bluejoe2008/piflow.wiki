@@ -155,7 +155,7 @@ https://github.com/cas-bigdatalab/piflow-web/releases/download/v0.9/piflow-web-v
 
 (3)、config.properties为配置文件。
 
-(4)、srart.sh 为启动脚本
+(4)、start.sh 为启动脚本
 
 (5)、stop.sh 为停止脚本
 
