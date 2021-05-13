@@ -423,6 +423,12 @@ CSV导入模式支持带入CSV文件
 
 ![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.0/png/d84d68e4c6ec6cdaa83e49edda9784f6.png)
 
+### 3.1.12 数据处理组件显隐管理
+
+支持设置数据处理组件的显示和隐藏，效果实时同步至流水线配置页面。
+
+![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.0/png/b39c91588796724aeb4213106591caae.png)
+
 ## 3.2 Restful API
 
 接口采用REST设计风格，目前需求如下接口：
