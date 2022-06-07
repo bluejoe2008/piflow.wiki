@@ -71,152 +71,152 @@ PiFlow server 及PiFlow web的使用说明
 
 ### 3.1.1 注册
 
-![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/e4a015752601e9083ca0a21d898ed560.png)
+![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/01.png)
 
 ### 3.1.2 登录
 
-![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/f8abf0e4b9e7c35986894dc4d087f6a2.png)
+![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/02.png)
 
 ### 3.1.4 首页
 
 首页展示了资源使用情况，包括CPU、内存和磁盘。同时，展示了流水线Flow的总体情况、Group的总体情况、调度Schedule的总体情况、数据源DataSource的总体情况、数据处理组件的基本情况。其中Processor为运行态流水线/流水线组，状态可分为Started开始、完成Completed、失败Failed、Killed杀死、其他Other状态。
 
-![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/969a800684ac60d841892ba277cbcf42.png)
+![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/03.png)
 
 同时，支持了国际化，如下图所示。
 
-![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/a68c8b641b92b6c7aad7773a672ac535.png)
+![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/04.png)
 
 ### 3.1.4 流水线Flow
 
 #### 3.1.4.1 流水线列表
 
-![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/78a4573dce738bd2449370f9ffddc15d.png)
+![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/05.png)
 
 -   可点击进入流水线配置页面按钮，对流水线进行配置。
 
-![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/a5349024fc8db058099eeeab28acd59c.png)
+![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/06.png)
 
 -   可编辑流水线信息
 
-![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/ed665ded6863d4be3173bc2bc68707f6.png)
+![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/07.png)
 
 -   可运行流水线
 
-![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/e41ba6858084729014208fda0b9a5da8.png)
+![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/08.png)
 
 -   可以debug模式运行流水线
 
-![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/e2004945a8232df40a4be022ca8dcbba.png)
+![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/09.png)
 
 -   可删除流水线
 
-![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/891986f488a1b58a9d1feefe8d7eede0.png)
+![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/10.png)
 
 -   可对流水线保存模板
 
-![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/0ec21d08b3190f74b6e806468cb4a630.png)
+![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/11.png)
 
 #### 3.1.4.2 创建流水线
 
 用户点击创建按钮，创建流水线。需要输入流水线名称及描述信息，同时可设置流水线需要的资源。
 
-![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/4e9ef5cc3c2c48531d0cbb96c21f51ca.png)
+![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/12.png)
 
 #### 3.1.4.3 配置流水线
 
 -   用户可通过拖拽方式进行流水线的配置，方式类似visio，如下图所示。
 
-![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/196a7a99a6675b13de7b16280a771ed1.png)
+![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/13.png)
 
 -   画布左边栏显示组件组和组件，可按关键字搜索。用户选择好组件后可拖至画布中央。
 
-![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/5e41f29adc56f48a11e366cb71964b1e.png)
+![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/14.png)
 
 -   画布右侧显示流水线基本信息，包括流水线名称及描述。
 
-![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/9a8d4dcf9ec91763d84da112503b8746.png)
+![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/15.png)
 
 - 画布中央选择任一数据处理组件，右侧显示该数据处理组件的基本信息，包括名称，描述，作者等信息。选择AttributeInfo
   Tab，显示该数据处理组件的属性信息，用户可根据实际需求进行配置。鼠标浮动到问号上会出现对应属性的说明，同时可以选择已设置好的数据源进行属性填充。
 
   数据处理组件基本信息如下图所示，点击StopName可对数据处理组件进行改名。
 
-![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/29f455cdbb86505e53921e34ca45fd2a.png)
+![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/16.png)
 
 数据处理组件属性信息设置如下图所示。“问号”按钮提示该属性描述信息，“红星”表示必填项。
 
-![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/4e8a0c5c64bce31c96c9726f2f78e00a.png)
+![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/17.png)
 
 数据处理组件属性样例信息如下图所示：
 
-![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/6bad68757e6bbbb3de2b285c59164d73.png)
+![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/18.png)
 
 数据处理组件数据源填充如下图所示。已选择数据源相关数据会自动填充到所选数据处理组件中。数据源变更后，相应组件的属性也会随之更新。
 
-![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/ab30baa0ab62a2a53121ae98893c14b4.png)
+![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/19.png)
 
 #### 3.1.4.4 运行流水线
 
 用户配置好流水线后，可点击运行按钮运行流水线。
 
-![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/c9667a2e3366c2f1df68c4eb6a634ab1.png)
+![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/20.png)
 
 支持运行单个数据处理组件和当前及以下数据处理组件。
 
-![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/ca448a8e10ab5c9d6f3d7784186ef450.png)
+![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/21.png)
 
 针对选中数据处理组件，需要给端口指定数据来源（测试数据管理，详见3.1.12）后运行
 
-![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/ac5ab217e48e5f79e0b861a7c50c722c.png)
+![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/22.png)
 
 #### 3.1.4.5 流水线监控
 
 加载完成之后，进入流水线监控页面。监控页面会显示整条流水线的执行状况，包括运行状态、执行进度、执行时间等。
 
-![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/4b7aa225d667724cf4d131203ef4b38a.png)
+![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/23.png)
 
 点击具体数据处理组件，显示该数据处理组件的运行状况，包括运行状态、执行时间。
 
-![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/94819e5c8445407656ab2a448f056d89.png)
+![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/24.png)
 
 #### 3.1.4.6 流水线日志
 
-![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/f19aec5e6da383e3f4fd82deeaa2d73d.png)
+![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/25.png)
 
 #### 3.1.4.7 调试流水线
 
 -   可以以Debug模式运行流水线，运行后可查看流经每条线上的数据信息，实现数据可溯源
 
-![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/bea241c3479deca8085bd1480ca46c7d.png)
+![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/26.png)
 
-![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/458067709215b1f7a74448ada1c562da.png)
+![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/27.png)
 
-![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/3fb3c84ac73286d9f9292cf635a8ef78.png)
+![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/28.png)
 
 #### 3.1.4.8 检查点
 
 -   流水线可设置检查点，再次运行时可选择从检查点运行
 
-![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/d8fef3b9b572baf509ef6c005f6377ad.png)
+![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/29.png)
 
 #### 3.1.4.9 可视化组件
 
-![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/7b3d2aefe8d9799a1d50bcc7d0a35922.png)
+![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/30.png)
 
-![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/a18a54ebcb042ad5b1e753461f670b3d.png)
+![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/31.png)
 
-![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/40544ea97427691af736d1c08788eae6.png)
+![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/32.png)
 
 #### 3.1.4.10 表格组件
 
 TableShow组件可以按表格形式展示数据。
 
-![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/0839ca18b1ed891ddbf0f73af608d6c2.png)
+![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/33.png)
 
 数据可以直接导出
 
-![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/d0f70afe171dce78cc3162df14558a43.png)
+![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/34.png)
 
 ### 3.1.5 流水线组Group
 
@@ -224,13 +224,13 @@ TableShow组件可以按表格形式展示数据。
 
 -   流水线组支持流水线的顺序调度功能，组嵌套功能。列表功能与流水线列表功能一致。列表支持进入、编辑、运行/停止、删除、保存模板功能。
 
-![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/508e6a24d3153bff1d9b168e423a47fb.png)
+![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/35.png)
 
 #### 3.1.5.2 新建流水线组
 
 -   点击创建按钮，输入流水线组名称和基本信息可创建流水线组Group。
 
-![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/b01b864e7ec4c1734d462afdd4af2a1d.png)
+![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/36.png)
 
 #### 3.1.5.3 配置流水线组
 
@@ -238,92 +238,92 @@ TableShow组件可以按表格形式展示数据。
 
 -   拖动左侧group图标
 
-![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/962d857fa6d81841b68e7d66fec1fab7.png)
+![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/37.png)
 
 ##### 3.1.5.3.2 创建flow
 
 -   拖动flow图标创建流水线flow
 
-![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/0ce7214d28dfafa361eb71797b420208.png)
+![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/38.png)
 
 ##### 3.1.5.3.3 创建label
 
 -   拖动Label可添加标签，用于备注说明
 
-![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/691a0860ccc3550de400e40fff27d9aa.png)
+![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/39.png)
 
 ##### 3.1.5.3.4 创建调度关系
 
 -   连线实现调度顺序
 
-![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/5d252f945b58e243b67e17db0bdd3266.png)
+![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/40.png)
 
 ##### 3.1.5.3.5 创建子group
 
 -   Group可双击进入，配置组内流水线组group、流水线flow、以及之间的调度顺序。下部有导航栏，可退出该级目录，返回上一级。同时可以返回根目录。
 
-![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/c37366a416edcbdbc8d3e156b2c17728.png)
+![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/41.png)
 
 ##### 3.1.5.3.6 配置流水线flow
 
 -   双击flow图标，可进入具体流水线的配置界面
 
-![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/74004a9c950b9938546b9bc4d60d1a6d.png)
+![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/42.png)
 
 ##### 3.1.5.3.7 导入流水线flow
 
 -   可导入flow列表中已配置的流水线
 
-![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/e40afa0d5300a994c13fb71d60edb02d.png)
+![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/43.png)
 
 ##### 3.1.5.3.8 更换图标
 
 -   右键group或flow，可支持更换图标
 
-![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/723edc23349f5db4e0206ab84f9183f3.png)
+![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/44.png)
 
 -   Group图标列表，支持用户上传
 
-![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/778fc60b703609d7bed36c1d3ddf1b65.png)
+![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/45.png)
 
 -   Flow图标列表，支持用户上传
 
-![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/9a586cd3d63b62ebe0468a556cbb48c8.png)
+![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/46.png)
 
 #### 3.1.5.4 运行流水线组
 
 -   运行
 
-![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/49f0195c9405a38396db913aeeb81abc.png)
+![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/47.png)
 
 -   可右键运行单个group或flow
 
-![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/6fcd81e765e4b35e6856d7e256a52c93.png)
+![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/48.png)
 
-![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/2cc6a0aa5fae6bf352e05b520f688a79.png)
+![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/49.png)
 
 #### 3.1.5.5 监控流水线组
 
 -   默认显示流水线组监控信息
 
-![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/eac334b51f911c2ab6485637ec3a61a8.png)
+![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/50.png)
 
 -   单击group或flow，显示点击组件的监控信息
 
-![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/5d46f397da6d8fe00d59881e51e0489f.png)
+![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/51.png)
 
 可双击进入group或flow，查看进一步监控信息
 
 #### 3.1.5.6 流水线组日志
 
-![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/fd427e60a1bf0cf972af6def8de99d62.png)
+![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/52.png)
 
 ### 3.1.6 运行态流水线Process
 
 已运行流水线组和流水线会显示在Process
 List中，包括开始时间、结束时间、进度、状态等。同时可对已运行流水线进行查看，在运行，停止，和删除操作。
 
-![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/3fb42bbf487a4b8ba0f3db86e1c80a83.png)
+![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/53.png)
 
 ### 3.1.7 模板Template
 
@@ -333,37 +333,37 @@ List中，包括开始时间、结束时间、进度、状态等。同时可对�
 
 -   流水线保存模板
 
-![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/843ef0e7d2ef3d8ae9b25fb7643e124a.png)
+![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/54.png)
 
 -   流水线组保存模板
 
-![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/222be5da30a64ff4a5f0ea6a775fda84.png)
+![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/55.png)
 
 #### 3.1.7.2 模板列表
 
-![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/693d307cd59e92e0802779534cc879ad.png)
+![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/56.png)
 
 #### 3.1.7.3 模板下载
 
-![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/ff7a0dd6e9a1dbe1829e9dd90cdf2f56.png)
+![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/57.png)
 
 #### 3.1.7.4 模板上传
 
-![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/71d433f9b14c302bf00e22f6714025f7.png)
+![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/58.png)
 
 #### 3.1.7.5 模板加载
 
 -   流水线模板加载
 
-![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/69f40f0793cf7ac591a41a693811d7b3.png)
+![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/59.png)
 
 -   流水线组模板加载
 
-![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/22734e828f3636d889c561d2779fe09a.png)
+![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/60.png)
 
 #### 3.1.7.6 模板删除
 
-![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/62e0f8092c59a8ccad58e2d279ba691d.png)
+![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/61.png)
 
 ### 3.1.8 数据源
 
@@ -371,13 +371,13 @@ List中，包括开始时间、结束时间、进度、状态等。同时可对�
 
 -   支持JDBC、ElasticSearch、等数据源的创建。同时支持自定义数据源（other）
 
-![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/4ac89d2cf621256a69adbdae78f9aee4.png)
+![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/62.png)
 
 #### 3.1.8.1 使用数据源
 
 在流水线配置页面，选择某个组件，设置该组件属性时，可从已配置数据源填充相关属性。同时数据源变更时，该组件属性也随之变更。
 
-![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/07dc26433713d8e1e6313bd637de034d.png)
+![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/63.png)
 
 ### 3.1.9 定时调度
 
@@ -385,95 +385,95 @@ List中，包括开始时间、结束时间、进度、状态等。同时可对�
 
 调度列表如下图所示，支持进入流水线/流水线组进行配置，支持编辑调度信息，启动调度、停止调度和删除调度。
 
-![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/2abd6f758395d6b380e986b44003a1c8.png)
+![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/64.png)
 
 新建调度如下图所示。需选择调度的类型（Flow/FlowGroup），Cron表达式，调度开始时间，调度结束时间，以及被调度的流水线/流水线组。
 
-![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/b3824ede714baaa43c0e62e793e6865a.png)
+![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/65.png)
 
 被调度成功的流水线会在Processor列表页显示。
 
-![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/380de8f2aa9f5f8036f4b76f6e1d7124.png)
+![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/66.png)
 
 ### 3.1.10 组件热插拔
 
 支持上传自定义开发组件jar包，mount成功后流水线配置页面会自动显示自定义开发组件。Unmount后，自定义开发组件会消失。
 
-![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/da71041edc8626c6c040dd9b8a4acb0f.png)
+![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/67.png)
 
 ### 3.1.11 依赖包管理
 
 支持上传Spark依赖的jar包，mount成功后运行流水线时会自动加载jar包。
 
-![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/2a47bb8980da3884cee6221f3b605ebf.png)
+![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/68.png)
 
 ### 3.1.12 测试数据管理
 
 支持创建测试数据，包括定义Schema、手工录入数据和CSV导入数据。测试数据管理可支持右键运行Stop功能（详见3.1.4.4）。
 
-![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/632b692fe3a97515467a32e739a1b97f.png)
+![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/69.png)
 
 测试数据支持Manual和CSV导入两种方式
 
-![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/cd7c9484527b427cd2035e4d510e4124.png)
+![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/70.png)
 
 手动录入模式，支持Schema定义和数据录入
 
-![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/4c0d5ff06d71839fb871ebd3538c35b9.png)
+![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/71.png)
 
-![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/9e3f3b79cbd438008babaeed0f96cd4d.png)
+![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/72.png)
 
 CSV导入模式支持带入CSV文件
 
-![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/972b6e9a965b640724e477c435f941d4.png)
+![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/73.png)
 
 ### 3.1.13 数据处理组件显隐管理
 
 支持设置数据处理组件的显示和隐藏，效果实时同步至流水线配置页面。
 
-![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/b39c91588796724aeb4213106591caae.png)
+![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/74.png)
 
 ### 3.1.14 交互式编程
 
 支持在线代码编程
 
-![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/f04fa7109e2b47589ef53d0f9e233faf.png)
+![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/75.png)
 
-![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/76ebdb286a91f9ceac97f90e2b011cbc.png)
+![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/76.png)
 
 ### 3.1.15 全局变量
 
 支持添加全局变量，下图展示全局变量列表
 
-![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/284646df7aaf6b9d4a4a221eb873727a.png)
+![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/77.png)
 
 添加全局变量
 
-![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/ae426867b81466a4d6b520da2b395c8b.png)
+![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/78.png)
 
 创建流水线时可选择需要加载的全局变量，流水内部可对全局变量进行引用。
 
 引用方式为”\${SPARK_HOME}”
 
-![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/807a5d2f0a3c0fde8019fb682c665952.png)
+![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/79.png)
 
 ### 3.1.15 用户管理
 
 支持对用户的管理，下图展示了用户列表。仅管理员有权限查看该部分功能。
 
-![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/bccefba440ad08876a7ede96c5920945.png)
+![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/80.png)
 
 管理员可修改用户名，重置密码，可冻结账号。
 
-![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/6748ef6dc7688e235a88f77437475217.png)
+![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/81.png)
 
 同时，记录用户的操作日志，包括ip地址、最后操作时间以及操作行为，内容以列表形式展示。
 
-![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/abb8250babf2134c2b785798500b45da.png)
+![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/82.png)
 
 用户跟在用户管理页面进行密码重置。
 
-![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/4898fcef86f2d6f8edd95fe9017382cb.png)
+![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.2/png/83.png)
 
 ## 3.2 Restful API
 
