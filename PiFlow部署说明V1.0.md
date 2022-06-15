@@ -142,7 +142,7 @@ export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/usr/local/lib64/python3.6/site-packages
 
 下载安装文件：
 
-https://github.com/cas-bigdatalab/piflow-web/releases/download/v0.9/piflow-web-v1.0.tar.gz
+https://github.com/cas-bigdatalab/piflow-web/releases/download/v1.0/piflow-web-v1.0.tar.gz
 
 将piflow-web-v1.0.tar.gz解压，如下图所示：  
 ![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V0.8/web_folder.png?raw=true)
