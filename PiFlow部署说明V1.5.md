@@ -2,7 +2,7 @@
 
 ## 1.1 环境要求
 
-1.已部署Spark2，Hadoop，Yarn，Hive(可选)
+1.已部署Spark2，Hadoop，Yarn，Hive(可选)，Docker(可选)
 
 2.JDK1.8
 
@@ -23,9 +23,9 @@ https://github.com/cas-bigdatalab/piflow/releases/tag/v1.4
 
 ### 1.3.1 下载安装文件：
 
-https://github.com/cas-bigdatalab/piflow/releases/download/v1.4/piflow-server-v1.4.tar.gz
+https://github.com/cas-bigdatalab/piflow/releases/download/v1.5/piflow-server-v1.5.tar.gz
 
-将piflow-server-v1.4.tar.gz解压，如下图所示：
+将piflow-server-v1.5.tar.gz解压，如下图所示：
 
 ![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V0.8/jar_foler.png?raw=true)
 
@@ -76,6 +76,11 @@ server.port=8001
 
 #h2db port
 h2.port=50001
+
+#If you want to upload python stop,please set hdfs configs
+#example hdfs.cluster=hostname:hostIP
+#hdfs.cluster=master:127.0.0.1
+#hdfs.web.url=master:50070
 ```
 
 
@@ -144,10 +149,10 @@ export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/usr/local/lib64/python3.6/site-packages
 
 下载安装文件：
 
-https://github.com/cas-bigdatalab/piflow-web/releases/download/v1.4/piflow-web-v1.4.tar.gz
+https://github.com/cas-bigdatalab/piflow-web/releases/download/v1.5/piflow-web-v1.5.tar.gz
 
 将piflow-web-v1.0.tar.gz解压，如下图所示：  
-![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.4/w01.png?raw=true)
+![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.5/w01.png?raw=true)
 
 解压后内容说明：
 
@@ -209,59 +214,17 @@ logging.level.org.flywaydb=warn
 logging.level.org.springframework.security=warn
 logging.level.org.hibernate.SQL=warn
 
+# If you need to upload python stop,please set docker.host
+#docker.host=tcp://localhost:2375
+#If you want to push docker images,please set these params
+#docker.tls.verify=false
+#docker.registry.url=http://localhost:7185
+#docker.project.name=piflow
+#docker.registry.user.name=admin
+#docker.registry.password=admin
+
 ```
 
-如果想使用H2DB数据库则使用这份配置文件
-
- ```properties
-
-server.servlet.session.timeout=3600
-syspara.interfaceUrlHead=http://127.0.0.1:8002
-syspara.livyServer=http://127.0.0.1:8998
-server.hdfs.url=None
-syspara.isIframe=true
-
-# Total maximum value of uploaded files
-spring.servlet.multipart.max-request-size=512MB
-# Maximum value of a single file
-spring.servlet.multipart.max-file-size=512MB
-
-# data source
-sysParam.datasource.type=h2
-# h2 Configuration
-#Configure the connection address of H2DB
-spring.datasource.url=jdbc:h2:file:/media/nature/linux_disk_0/PiFlow_DB/piflow_web
-#Configure database user name
-spring.datasource.username=Admin
-#Configuration database password
-spring.datasource.password=Admin
-#Configure JDBC Driver
-# Can not be configured, according to the URL automatic identification, recommended configuration
-spring.datasource.driver-class-name=org.h2.Driver
-##H2DB web console settings
-spring.datasource.platform=h2
-#After this configuration, h2 web consloe can be accessed remotely. Otherwise it can only be accessed locally.
-spring.h2.console.settings.web-allow-others=true
-#With this configuration, you can access h2 web consloe through YOUR_URL / h2. YOUR_URL is the access URL of your program.
-spring.h2.console.path=/h2
-#With this configuration, h2 web consloe will start when the program starts. Of course this is the default. If you #don't want to start h2 web consloe when you start the program, then set it to false.
-spring.h2.console.enabled=true
-
-spring.flyway.locations=classpath:db/flyway-h2db/
-
-
-# Log Coordination Standard
-logging.level.cn.cnic.*.mapper.*=warn
-logging.level.root=warn
-logging.level.org.flywaydb=warn
-logging.level.org.springframework.security=warn
-logging.level.org.hibernate.SQL=warn
-
- ```
-
-
-
- 
 
 运行
 
