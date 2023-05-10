@@ -1,6 +1,7 @@
 # Piflow组件开发说明书
 
-## 样例
+## Scala
+### 样例
 
 请下载样例工程，并参考ShowData组件进行开发，依赖包piflow-configure.jar在lib目录下  
 <https://github.com/cas-bigdatalab/piflowExternal>
@@ -8,7 +9,7 @@
 请注意getIcon函数的调用方式有所更改：ImageUtil.getImage("icon/csv/CsvParser.png", this.getClass.getName)  
 ![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.4/png/stop_dev/1.png?raw=true)
 
-## 1.1环境要求
+### 1.1环境要求
 
 1.开发工具Intellij IDEA
 
@@ -16,9 +17,9 @@
 
 3.集群环境部署Hadoop2.7.0，Spark2.1.0（可根据实际情况部署进行修改）
 
-## 1.2 独立开发步骤
+### 1.2 独立开发步骤
 
-### 1.2.1 新建Maven工程
+#### 1.2.1 新建Maven工程
 
 1.  导入piflow-configure.jar包
 
@@ -185,7 +186,7 @@
 
 
 
-### 1.2.2 开发Stop
+#### 1.2.2 开发Stop
 
 1.新建package cn.piflow.bundle
 
@@ -193,7 +194,7 @@
 
 ![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.4/png/stop_dev/3.png?raw=true)
 
-### build jar 包
+#### build jar 包
 
 首先选择File-\>Project Structure
 
@@ -225,7 +226,7 @@
 
 ![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.4/png/stop_dev/11.png?raw=true)
 
-### 发布jar包
+#### 发布jar包
 
 1.  V0.8及以上版本：StopHub列表中点击上传按钮进行上传，上传成功之后进行Mount操作。成功后在流水线配置页面即可显示该jar中对应的数据处理组件
 
@@ -233,9 +234,35 @@
 
 ![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.4/png/stop_dev/14.png?raw=true)
 
-## 1.3 PiFlowServer中的开发步骤
+### 1.3 PiFlowServer中的开发步骤
 
 在PiFlow-bundle模块中新建类，继承ConfigurableStop并实现对应接口，具体参考样例小节。完成后build
 jar包并替换piflow-server.jar,重启服务即可。
 
 ![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.4/png/stop_dev/15.png?raw=true)
+
+## Python
+
+### 样例
+请下载样例zip包，并参考进行开发
+<https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.5/python>
+
+### 1.1环境要求
+1. 语言要求python
+2. 开发工具可自行选择
+
+### 1.2独立开发步骤
+1. 导入data_connect.py中的依赖函数DataConnect；
+2. 自定义输入端口，用于数据读取（如有多个输入源，可多次调用）；
+3. 自定义输出端口，用于数据输出（如有多个输出源，可多次调用）；
+4. 自定义算法属性。如果模型算法需要参数输入，则需要自定义算法属性；
+5. 将python组件打包成zip包（zip包中必须包含模型算法及其需要的依赖（requirements.txt））。
+
+### 发布zip包
+1.上传zip包并mount，mount成功后选择组件并编辑保存基本信息以及图标。自定义输入输出端口（如果不填，默认有一个输入输出DefaultPort）；如果需要参数输入，则设置参数及输入样例。成功后在流水线配置页面即可显示该zip中对应的数据处理组件。
+![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.5/1.png?raw=true)
+![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.5/2.png?raw=true)
+![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.5/3.png?raw=true)
+![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.5/4.png?raw=true)
+
+
