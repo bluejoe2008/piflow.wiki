@@ -376,6 +376,19 @@ PiFlow V1.6
 
 [13.8.2properties 36](#1382properties)
 
+[13.11 TbaseWrite 35](#1311-tbasewrite)
+
+[13.11.1port 35](#13111port)
+
+[13.11.2properties 36](#13112properties)
+
+[13.12 TbaseRead 35](#1312-tbasewrite)
+
+[13.12.1port 35](#13121port)
+
+[13.12.2properties 36](#13122properties)
+
+
 [14. Json 36](#json)
 
 [14.1 jsonParser 36](#141-jsonparser)
@@ -1995,6 +2008,50 @@ outport：默认端口
 | password | Password | “”                                         | 无     | 否       | 连接clickhouse的用户密码 | 123456                                   |
 | dbtable  | DBTable  | “”                                         | 无     | 是       | 写入的表名               | test                                     |
 | driver   | Driver   | “ru.yandex.clickhouse.ClickHouseDriver”    | 无     | 是       | clickhouse的jdbc驱动     | ru.yandex.clickhouse.ClickHouseDriver    |
+
+
+## 13.11 TbaseWrite
+
+Jdbc写入Tbase数据
+
+### 13.11.1port
+
+inport：默认端口
+
+outport：默认端口
+
+### 13.10.2properties
+
+
+| 名称       | 展示名称 | 默认值                                    | 允许值 | 是否必填 | 描述  | 例子                                     |
+|----------| -------- | ----------------------------------------- | ------ |------| --- | ---------------------------------------- |
+| url      | url      | “jdbc:postgresql://127.0.0.1:30004/tbase” | 无     | 是    | Url地址 |  |
+| user     | user     | “”                                        | 无     | 是    | 用户名 | default                                  |
+| password | password | “”                                        | 无     | 是    | 用户密码 | 123456                                   |
+| dbtable  | dbtable  | “”                                        | 无     | 是    | 写入的表名 | test                                     |
+| saveMode | saveMode   | “”   | 无     | 是    | 保存模式 |     |
+
+## 13.11 TbaseRead
+
+Jdbc读取Tbase数据
+
+### 13.11.1port
+
+inport：默认端口
+
+outport：默认端口
+
+### 13.10.2properties
+
+
+| 名称     | 展示名称 | 默认值                                    | 允许值 | 是否必填 | 描述  | 例子                                     |
+| -------- | -------- | ----------------------------------------- | ------ |------| --- | ---------------------------------------- |
+| url      | url      | “jdbc:postgresql://127.0.0.1:30004/tbase” | 无     | 是    | Url地址 |  |
+| user     | user     | “”                                        | 无     | 是    | 用户名 | default                                  |
+| password | password | “”                                        | 无     | 是    | 用户密码 | 123456                                   |
+| selectedContent  | selectedContent  | “”                                        | 无     | 是    | 选取字段(*代表全部字段) | test                                     |
+| tableName   | tableName   | “”   | 无     | 是    | 表名 |     |
+
 
 # Json
 
