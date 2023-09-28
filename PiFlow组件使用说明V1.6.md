@@ -2020,7 +2020,7 @@ inport：默认端口
 
 outport：默认端口
 
-### 13.10.2properties
+### 13.11.2properties
 
 
 | 名称       | 展示名称 | 默认值                                    | 允许值 | 是否必填 | 描述  | 例子                                     |
@@ -2031,17 +2031,17 @@ outport：默认端口
 | dbtable  | dbtable  | “”                                        | 无     | 是    | 写入的表名 | test                                     |
 | saveMode | saveMode   | “”   | 无     | 是    | 保存模式 |     |
 
-## 13.11 TbaseRead
+## 13.12 TbaseRead
 
 Jdbc读取Tbase数据
 
-### 13.11.1port
+### 13.12.1port
 
 inport：默认端口
 
 outport：默认端口
 
-### 13.10.2properties
+### 13.12.2properties
 
 
 | 名称     | 展示名称 | 默认值                                    | 允许值 | 是否必填 | 描述  | 例子                                     |
