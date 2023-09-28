@@ -382,12 +382,11 @@ PiFlow V1.6
 
 [13.11.2properties 36](#13112properties)
 
-[13.12 TbaseRead 35](#1312-tbasewrite)
+[13.12 TbaseRead 35](#1312-tbaseread)
 
 [13.12.1port 35](#13121port)
 
 [13.12.2properties 36](#13122properties)
-
 
 [14. Json 36](#json)
 
