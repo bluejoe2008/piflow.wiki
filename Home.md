@@ -35,10 +35,10 @@
 ![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/architecture.png) 
 ## 要求
 * JDK 1.8
-* Scala-2.11.8
+* Scala-2.12.8
 * Apache Maven 3.1.0 
-* Spark-2.1.0 及以上版本
-* Hadoop-2.6.0 
+* Spark-3.4.0 及以上版本
+* Hadoop-3.3.0 
 
 ## 开始
 ### Build πFlow:  
