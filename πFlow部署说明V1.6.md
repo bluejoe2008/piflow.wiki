@@ -1,4 +1,4 @@
-# 1.Piflow Server
+# 1.πFlow Server
 
 ## 1.1 环境要求
 
@@ -9,10 +9,10 @@
 3.scala 2.12.18
 
 4.需使用的端口包括
-  - 8002: PiFLow Server
-  - 50002: h2db port of PiFlow Server
-  - 6002: PiFlow Web service
-  - 6001: PiFlow web Page access address
+  - 8002: πFlow Server
+  - 50002: h2db port of πFlow Server
+  - 6002: πFlow Web service
+  - 6001: πFlow web Page access address
   - 6443: the default https listening port of tomcat
 
 ## 1.2 Release说明
@@ -29,17 +29,17 @@ https://github.com/cas-bigdatalab/piflow/releases/download/v1.6/piflow-server-v1
 
 ![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V0.8/jar_foler.png?raw=true)
 
-1. bin为PiFlow命令行工具；
+1. bin为πFlow命令行工具；
 
 2. classpath为用户自定开发组件Stop放置路径；
 
 3. config.properties为配置文件；
 
-4. lib为piflowServer所需jar包；piflow-server-0.9.jar为piflowServer本身jar
+4. lib为πFlow Server所需jar包；piflow-server-0.9.jar为πFlow Server本身jar
 
-5. logs为PiFlow日志目录
+5. logs为πFlow日志目录
 
-6. start.sh、restart.sh、stop.sh、status.sh为piflowServer启动停止脚本。
+6. start.sh、restart.sh、stop.sh、status.sh为πFlow Server启动停止脚本。
 
 7. scala为可编程脚本存放目录
 
@@ -137,7 +137,7 @@ export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/usr/local/lib64/python3.6/site-packages
 
  
 
-# 2.Piflow Web
+# 2.πFlow Web
 
 ## 1.1 环境要求
 
