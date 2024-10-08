@@ -121,7 +121,7 @@ PiFlow server 及PiFlow web的使用说明
 
 #### 3.1.4.2 创建流水线
 
-用户点击创建按钮，创建流水线。需要输入流水线名称及描述信息，同时可设置流水线需要的资源。
+-   用户点击创建按钮，创建流水线。需要输入流水线名称及描述信息，同时可设置流水线需要的资源。
 
 ![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.4/png/12.png)
 
@@ -139,46 +139,46 @@ PiFlow server 及PiFlow web的使用说明
 
 ![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.4/png/15.png)
 
-- 画布中央选择任一数据处理组件，右侧显示该数据处理组件的基本信息，包括名称，描述，作者等信息。选择AttributeInfo
+-   画布中央选择任一数据处理组件，右侧显示该数据处理组件的基本信息，包括名称，描述，作者等信息。选择AttributeInfo
   Tab，显示该数据处理组件的属性信息，用户可根据实际需求进行配置。鼠标浮动到问号上会出现对应属性的说明，同时可以选择已设置好的数据源进行属性填充。
 
-  数据处理组件基本信息如下图所示，点击StopName可对数据处理组件进行改名。
+-   数据处理组件基本信息如下图所示，点击StopName可对数据处理组件进行改名。
 
 ![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.4/png/16.png)
 
-数据处理组件属性信息设置如下图所示。“问号”按钮提示该属性描述信息，“红星”表示必填项。
+-   数据处理组件属性信息设置如下图所示。“问号”按钮提示该属性描述信息，“红星”表示必填项。
 
 ![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.4/png/17.png)
 
-数据处理组件属性样例信息如下图所示：
+-   数据处理组件属性样例信息如下图所示：
 
 ![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.4/png/18.png)
 
-数据处理组件数据源填充如下图所示。已选择数据源相关数据会自动填充到所选数据处理组件中。数据源变更后，相应组件的属性也会随之更新。
+-   数据处理组件数据源填充如下图所示。已选择数据源相关数据会自动填充到所选数据处理组件中。数据源变更后，相应组件的属性也会随之更新。
 
 ![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.4/png/19.png)
 
 #### 3.1.4.4 运行流水线
 
-用户配置好流水线后，可点击运行按钮运行流水线。
+-   用户配置好流水线后，可点击运行按钮运行流水线。
 
 ![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.4/png/20.png)
 
-支持运行单个数据处理组件和当前及以下数据处理组件。
+-   支持运行单个数据处理组件和当前及以下数据处理组件。
 
 ![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.4/png/21.png)
 
-针对选中数据处理组件，需要给端口指定数据来源（测试数据管理，详见3.1.12）后运行
+-   针对选中数据处理组件，需要给端口指定数据来源（测试数据管理，详见3.1.12）后运行
 
 ![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.4/png/22.png)
 
 #### 3.1.4.5 流水线监控
 
-加载完成之后，进入流水线监控页面。监控页面会显示整条流水线的执行状况，包括运行状态、执行进度、执行时间等。
+-   加载完成之后，进入流水线监控页面。监控页面会显示整条流水线的执行状况，包括运行状态、执行进度、执行时间等。
 
 ![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.4/png/23.png)
 
-点击具体数据处理组件，显示该数据处理组件的运行状况，包括运行状态、执行时间。
+-   点击具体数据处理组件，显示该数据处理组件的运行状况，包括运行状态、执行时间。
 
 ![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.4/png/24.png)
 
@@ -212,17 +212,17 @@ PiFlow server 及PiFlow web的使用说明
 
 #### 3.1.4.10 表格组件
 
-TableShow组件可以按表格形式展示数据。
+-   TableShow组件可以按表格形式展示数据。
 
 ![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.4/png/33.png)
 
-数据可以直接导出
+-   数据可以直接导出
 
 ![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.4/png/34.png)
 
 #### 3.1.4.11 流程控制
 
-可以动态停用配置好的流水线中的组件
+-   可以动态停用配置好的流水线中的组件
 
 ![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.4/png/34-1.png)
 
@@ -230,35 +230,35 @@ TableShow组件可以按表格形式展示数据。
 
 #### 3.1.4.11 流程发布
 
-组件发布，可以对流水线中的组件进行发布
+-   组件发布，可以对流水线中的组件进行发布
 
 ![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.4/png/34-3.png)
 
-发布列表
+-   发布列表
 
 ![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.4/png/34-4.png)
 
-发布后,可运行流水线
+-   发布后,可运行流水线
 
 ![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.4/png/34-5.png)
 
-编辑发布后组件属性
+-   编辑发布后组件属性
 
 ![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.4/png/34-6.png)
 
 ![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.4/png/34-7.png)
 
-复制发布地址
+-   复制发布地址
 
 ![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.4/png/34-8.png)
 
-删除发布
+-   删除发布
 
 ![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.4/png/34-9.png)
 
 #### 3.1.4.11 可视化集成
 
-集成可视化工具，可以在运行流水线后查看
+-   集成可视化工具，可以在运行流水线后查看
 
 ![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.4/png/34-10.png)
 
