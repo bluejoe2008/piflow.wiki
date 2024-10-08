@@ -256,7 +256,7 @@ TableShow组件可以按表格形式展示数据。
 
 删除发布
 
-![](https://gitee.com/piper0315/piflow/blob/master/doc/V1.9/vis.png)
+![](https://github.com/cas-bigdatalab/piflow/raw/master/doc/V1.4/png/34-9.png)
 
 #### 3.1.4.11 可视化
 
