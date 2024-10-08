@@ -1,4 +1,4 @@
-# 1.πFlow Server
+# 1 πFlow Server
 
 ## 1.1 环境要求
 
@@ -144,7 +144,7 @@ export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/usr/local/lib64/python3.6/site-packages
 
  
 
-# 2.πFlow Web
+# 2 πFlow Web
 
 ## 1.1 环境要求
 
@@ -184,8 +184,6 @@ https://github.com/cas-bigdatalab/piflow-web/releases/download/v1.9/piflow-web-v
  
 
 **config.properties配置文件如下;**
-
-如果想使用MySQL数据库则使用这份配置文件
 
 ```
 server.servlet.session.timeout=3600
