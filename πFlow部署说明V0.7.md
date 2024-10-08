@@ -1,4 +1,4 @@
-# 1.Piflow Server
+# 1.πFlow Server
 
 ## 1.1 环境要求
 
@@ -112,7 +112,7 @@ export PATH=$PATH:$SCALA_HOME/bin
 
  
 
-# 2.Piflow Web
+# 2.πFlow Web
 
 ## 1.1 环境要求
 
