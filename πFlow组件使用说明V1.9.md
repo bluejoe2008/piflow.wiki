@@ -3425,4 +3425,4 @@ outport：Default
 | Port | Port |        | 无     | 是       | 数据库服务端口 |
 | GRPC Port | GRPC Port |        | 无     | 是       | 数据库服务GRPC连接端口 |
 | Embed Provider | Embed Provider |        | 无     | 是       | 向量化模型 |
-| Metric | Metric | 向量距离度量方式，支持 `cosine`、`euclid`、`dot`、`manhattan` |
+| Metric | Metric |        | 无     | 是       | 向量距离度量方式，支持 `cosine`、`euclid`、`dot`、`manhattan` |
