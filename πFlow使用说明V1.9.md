@@ -262,7 +262,7 @@ TableShow组件可以按表格形式展示数据。
 
 -   支持数据可视化
 
-![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.9/png/vis.png)
+![](https://gitee.com/piper0315/piflow/blob/master/doc/V1.9/vis.png)
 
 -   支持集成可视化工具，可以在运行流水线后查看
 
