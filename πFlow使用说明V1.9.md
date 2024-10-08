@@ -123,7 +123,7 @@
 
 #### 3.1.4.2 创建流水线
 
-用户点击创建按钮，创建流水线。需要输入流水线名称及描述信息，同时可设置流水线需要的资源。
+-   用户点击创建按钮，创建流水线。需要输入流水线名称及描述信息，同时可设置流水线需要的资源。
 
 ![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.4/png/12.png)
 
@@ -141,46 +141,46 @@
 
 ![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.4/png/15.png)
 
-- 画布中央选择任一数据处理组件，右侧显示该数据处理组件的基本信息，包括名称，描述，作者等信息。选择AttributeInfo
+-   画布中央选择任一数据处理组件，右侧显示该数据处理组件的基本信息，包括名称，描述，作者等信息。选择AttributeInfo
   Tab，显示该数据处理组件的属性信息，用户可根据实际需求进行配置。鼠标浮动到问号上会出现对应属性的说明，同时可以选择已设置好的数据源进行属性填充。
 
-  数据处理组件基本信息如下图所示，点击StopName可对数据处理组件进行改名。
+-   数据处理组件基本信息如下图所示，点击StopName可对数据处理组件进行改名。
 
 ![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.4/png/16.png)
 
-数据处理组件属性信息设置如下图所示。“问号”按钮提示该属性描述信息，“红星”表示必填项。
+-   数据处理组件属性信息设置如下图所示。“问号”按钮提示该属性描述信息，“红星”表示必填项。
 
 ![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.4/png/17.png)
 
-数据处理组件属性样例信息如下图所示：
+-   数据处理组件属性样例信息如下图所示：
 
 ![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.4/png/18.png)
 
-数据处理组件数据源填充如下图所示。已选择数据源相关数据会自动填充到所选数据处理组件中。数据源变更后，相应组件的属性也会随之更新。
+-   数据处理组件数据源填充如下图所示。已选择数据源相关数据会自动填充到所选数据处理组件中。数据源变更后，相应组件的属性也会随之更新。
 
 ![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.4/png/19.png)
 
 #### 3.1.4.4 运行流水线
 
-用户配置好流水线后，可点击运行按钮运行流水线。
+-   用户配置好流水线后，可点击运行按钮运行流水线。
 
 ![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.4/png/20.png)
 
-支持运行单个数据处理组件和当前及以下数据处理组件。
+-   支持运行单个数据处理组件和当前及以下数据处理组件。
 
 ![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.4/png/21.png)
 
-针对选中数据处理组件，需要给端口指定数据来源（测试数据管理，详见3.1.12）后运行
+-   针对选中数据处理组件，需要给端口指定数据来源（测试数据管理，详见3.1.12）后运行
 
 ![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.4/png/22.png)
 
 #### 3.1.4.5 流水线监控
 
-加载完成之后，进入流水线监控页面。监控页面会显示整条流水线的执行状况，包括运行状态、执行进度、执行时间等。
+-   加载完成之后，进入流水线监控页面。监控页面会显示整条流水线的执行状况，包括运行状态、执行进度、执行时间等。
 
 ![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.4/png/23.png)
 
-点击具体数据处理组件，显示该数据处理组件的运行状况，包括运行状态、执行时间。
+-   点击具体数据处理组件，显示该数据处理组件的运行状况，包括运行状态、执行时间。
 
 ![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.4/png/24.png)
 
@@ -214,17 +214,17 @@
 
 #### 3.1.4.10 表格组件
 
-TableShow组件可以按表格形式展示数据。
+-   TableShow组件可以按表格形式展示数据。
 
 ![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.4/png/33.png)
 
-数据可以直接导出
+-   数据可以直接导出
 
 ![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.4/png/34.png)
 
 #### 3.1.4.11 流程控制
 
-可以动态停用配置好的流水线中的组件
+-   可以动态停用配置好的流水线中的组件
 
 ![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.4/png/34-1.png)
 
@@ -232,29 +232,29 @@ TableShow组件可以按表格形式展示数据。
 
 #### 3.1.4.11 流程发布
 
-组件发布，可以对流水线中的组件进行发布
+-   组件发布，可以对流水线中的组件进行发布
 
 ![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.4/png/34-3.png)
 
-发布列表
+-   发布列表
 
 ![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.4/png/34-4.png)
 
-发布后,可运行流水线
+-   发布后,可运行流水线
 
 ![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.4/png/34-5.png)
 
-编辑发布后组件属性
+-   编辑发布后组件属性
 
 ![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.4/png/34-6.png)
 
 ![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.4/png/34-7.png)
 
-复制发布地址
+-   复制发布地址
 
 ![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.4/png/34-8.png)
 
-删除发布
+-   删除发布
 
 ![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.4/png/34-9.png)
 
@@ -362,7 +362,7 @@ TableShow组件可以按表格形式展示数据。
 
 ![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.4/png/51.png)
 
-可双击进入group或flow，查看进一步监控信息
+-   可双击进入group或flow，查看进一步监控信息
 
 #### 3.1.5.6 流水线组日志
 
@@ -370,14 +370,13 @@ TableShow组件可以按表格形式展示数据。
 
 ### 3.1.6 运行态流水线Process
 
-已运行流水线组和流水线会显示在Process
-List中，包括开始时间、结束时间、进度、状态等。同时可对已运行流水线进行查看，在运行，停止，和删除操作。
+-   已运行流水线组和流水线会显示在Process。List中，包括开始时间、结束时间、进度、状态等。同时可对已运行流水线进行查看，在运行，停止，和删除操作。
 
 ![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.4/png/53.png)
 
 ### 3.1.7 模板Template
 
-流水线组和流水线可保存成模板
+-   流水线组和流水线可保存成模板
 
 #### 3.1.7.1 模板保存
 
@@ -425,48 +424,48 @@ List中，包括开始时间、结束时间、进度、状态等。同时可对�
 
 #### 3.1.8.1 使用数据源
 
-在流水线配置页面，选择某个组件，设置该组件属性时，可从已配置数据源填充相关属性。同时数据源变更时，该组件属性也随之变更。
+-   在流水线配置页面，选择某个组件，设置该组件属性时，可从已配置数据源填充相关属性。同时数据源变更时，该组件属性也随之变更。
 
 ![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.4/png/63.png)
 
 ### 3.1.9 定时调度
 
-支持对已配置流水线/流水线组进行定时调度，调度采用Cron表达式进行设置，支持设置调度的开始时间和结束时间。
+-   支持对已配置流水线/流水线组进行定时调度，调度采用Cron表达式进行设置，支持设置调度的开始时间和结束时间。
 
-调度列表如下图所示，支持进入流水线/流水线组进行配置，支持编辑调度信息，启动调度、停止调度和删除调度。
+-   调度列表如下图所示，支持进入流水线/流水线组进行配置，支持编辑调度信息，启动调度、停止调度和删除调度。
 
 ![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.4/png/64.png)
 
-新建调度如下图所示。需选择调度的类型（Flow/FlowGroup），Cron表达式，调度开始时间，调度结束时间，以及被调度的流水线/流水线组。
+-   新建调度如下图所示。需选择调度的类型（Flow/FlowGroup），Cron表达式，调度开始时间，调度结束时间，以及被调度的流水线/流水线组。
 
 ![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.4/png/65.png)
 
-被调度成功的流水线会在Processor列表页显示。
+-   被调度成功的流水线会在Processor列表页显示。
 
 ![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.4/png/66.png)
 
 ### 3.1.10 自定义组件
 
 #### 3.1.10.1 组件热插拔
-支持上传自定义开发组件jar包/zip包，mount成功后流水线配置页面会自动显示自定义开发组件。Unmount后，自定义开发组件会消失。
+-   支持上传自定义开发组件jar包/zip包，mount成功后流水线配置页面会自动显示自定义开发组件。Unmount后，自定义开发组件会消失。
 
 ![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.4/png/67.png)
 
 ### 3.1.10.2 组件发布到组件市场
 
-到组件市场(https://market.casdc.cn/components)注册开发者账号
+-   到组件市场(https://market.casdc.cn/components)注册开发者账号
 
 ![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.4/png/67-1.png)
 
 ![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.4/png/67-2.png)
 
-复制AccessKey，绑定到PiFlow
+-   复制AccessKey，绑定到PiFlow
 
 ![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.4/png/67-3.png)
 
 ![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.4/png/67-4.png)
 
-支持上传自定义开发组件jar包，mount成功后可发布到组件市场
+-   支持上传自定义开发组件jar包，mount成功后可发布到组件市场
 
 ![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.4/png/67-5.png)
 
@@ -478,39 +477,39 @@ List中，包括开始时间、结束时间、进度、状态等。同时可对�
 
 ### 3.1.11 依赖包管理
 
-支持上传Spark依赖的jar包，mount成功后运行流水线时会自动加载jar包。
+-   支持上传Spark依赖的jar包，mount成功后运行流水线时会自动加载jar包。
 
 ![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.4/png/68.png)
 
 ### 3.1.12 测试数据管理
 
-支持创建测试数据，包括定义Schema、手工录入数据和CSV导入数据。测试数据管理可支持右键运行Stop功能（详见3.1.4.4）。
+-   支持创建测试数据，包括定义Schema、手工录入数据和CSV导入数据。测试数据管理可支持右键运行Stop功能（详见3.1.4.4）。
 
 ![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.4/png/69.png)
 
-测试数据支持Manual和CSV导入两种方式
+-   测试数据支持Manual和CSV导入两种方式
 
 ![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.4/png/70.png)
 
-手动录入模式，支持Schema定义和数据录入
+-   手动录入模式，支持Schema定义和数据录入
 
 ![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.4/png/71.png)
 
 ![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.4/png/72.png)
 
-CSV导入模式支持带入CSV文件
+-   CSV导入模式支持带入CSV文件
 
 ![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.4/png/73.png)
 
 ### 3.1.13 数据处理组件显隐管理
 
-支持设置数据处理组件的显示和隐藏，效果实时同步至流水线配置页面。
+-   支持设置数据处理组件的显示和隐藏，效果实时同步至流水线配置页面。
 
 ![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.4/png/74.png)
 
 ### 3.1.14 交互式编程
 
-支持在线代码编程
+-   支持在线代码编程
 
 ![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.4/png/75.png)
 
@@ -518,53 +517,51 @@ CSV导入模式支持带入CSV文件
 
 ### 3.1.15 全局变量
 
-支持添加全局变量，下图展示全局变量列表
+-   支持添加全局变量，下图展示全局变量列表
 
 ![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.4/png/77.png)
 
-添加全局变量
+-   添加全局变量
 
 ![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.4/png/78.png)
 
-创建流水线时可选择需要加载的全局变量，流水内部可对全局变量进行引用。
-
-引用方式为”\${SPARK_HOME}”
+-   创建流水线时可选择需要加载的全局变量，流水内部可对全局变量进行引用。引用方式为”\${SPARK_HOME}”
 
 ![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.4/png/79.png)
 
 ### 3.1.15 用户管理
 
-支持对用户的管理，下图展示了用户列表。仅管理员有权限查看该部分功能。
+-   支持对用户的管理，下图展示了用户列表。仅管理员有权限查看该部分功能。
 
 ![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.4/png/80.png)
 
-管理员可修改用户名，重置密码，可冻结账号。
+-   管理员可修改用户名，重置密码，可冻结账号。
 
 ![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.4/png/81.png)
 
-同时，记录用户的操作日志，包括ip地址、最后操作时间以及操作行为，内容以列表形式展示。
+-   同时，记录用户的操作日志，包括ip地址、最后操作时间以及操作行为，内容以列表形式展示。
 
 ![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.4/png/82.png)
 
-用户跟在用户管理页面进行密码重置。
+-   用户跟在用户管理页面进行密码重置。
 
 ![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.4/png/83.png)
 
 ### 3.1.16 用户管理
 
-支持对用户的管理，下图展示了用户列表。仅管理员有权限查看该部分功能。
+-   支持对用户的管理，下图展示了用户列表。仅管理员有权限查看该部分功能。
 
 ![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.4/png/80.png)
 
-管理员可修改用户名，重置密码，可冻结账号。
+-   管理员可修改用户名，重置密码，可冻结账号。
 
 ![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.4/png/81.png)
 
-同时，记录用户的操作日志，包括ip地址、最后操作时间以及操作行为，内容以列表形式展示。
+-   同时，记录用户的操作日志，包括ip地址、最后操作时间以及操作行为，内容以列表形式展示。
 
 ![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.4/png/82.png)
 
-用户跟在用户管理页面进行密码重置。
+-   用户跟在用户管理页面进行密码重置。
 
 ![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.4/png/83.png)
 
