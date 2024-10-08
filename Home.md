@@ -1,5 +1,5 @@
 ![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/piflow-logo2.png)  
-PiFlow是一个简单易用，功能强大的大数据流水线系统。
+πFlow是一个简单易用，功能强大的大数据流水线系统。
 
 ## 目录
 
@@ -18,6 +18,7 @@ PiFlow是一个简单易用，功能强大的大数据流水线系统。
   - 监控流水线
   - 查看流水线日志
   - 检查点功能
+  - 可视化功能
   
 - 扩展性强:
   - 支持自定义开发数据处理组件
@@ -40,7 +41,7 @@ PiFlow是一个简单易用，功能强大的大数据流水线系统。
 * Hadoop-2.6.0 
 
 ## 开始
-### Build PiFlow:  
+### Build πFlow:  
 - `install external package`
           
           mvn install:install-file -Dfile=/../piflow/piflow-bundle/lib/spark-xml_2.11-0.4.2.jar -DgroupId=com.databricks -DartifactId=spark-xml_2.11 -Dversion=0.4.2 -Dpackaging=jar
@@ -68,9 +69,9 @@ PiFlow是一个简单易用，功能强大的大数据流水线系统。
           [INFO] ------------------------------------------------------------------------
 
 
-### 运行 Piflow Server：
+### 运行 πflow Server：
 
-- `Intellij上运行PiFlow Server`:   
+- `Intellij上运行πFlow Server`:   
   - 下载 piflow: git clone https://github.com/cas-bigdatalab/piflow.git
   - 将PiFlow导入到Intellij
   - 编辑配置文件config.properties
@@ -106,7 +107,7 @@ PiFlow是一个简单易用，功能强大的大数据流水线系统。
   - 运行、停止、重启PiFlow Server  
     start.sh、stop.sh、 restart.sh、 status.sh  
   
-  - 测试 PiFlow Server
+  - 测试 πFlow Server
     - 设置环境变量 PIFLOW_HOME  
       - vim /etc/profile  
         export PIFLOW_HOME=/yourPiflowPath/bin  
@@ -124,27 +125,43 @@ PiFlow是一个简单易用，功能强大的大数据流水线系统。
         
 - `如何配置config.properties`
      
-      #spark and yarn config
-      spark.master=yarn
-      spark.deploy.mode=cluster
-      
-      #hdfs default file system
-      fs.defaultFS=hdfs://10.0.86.191:9000
-      
-      #yarn resourcemanager.hostname
-      yarn.resourcemanager.hostname=10.0.86.191
-      
-      #if you want to use hive, set hive metastore uris
-      #hive.metastore.uris=thrift://10.0.88.71:9083
-      
-      #show data in log, set 0 if you do not want to show data in logs
-      data.show=10
-      
-      #server port
-      server.port=8002
-      
-      #h2db port
-      h2.port=50002
+  spark.master=yarn
+  spark.deploy.mode=cluster
+  
+  #hdfs default file system
+  fs.defaultFS=hdfs://master:9000
+  
+  #yarn resourcemanager.hostname
+  yarn.resourcemanager.hostname=master
+  
+  #if you want to use hive, set hive metastore uris
+  #hive.metastore.uris=thrift://master:9083
+  
+  #show data in log, set 0 if you do not want to show data in logs
+  data.show=5
+  
+  #server ip and port, ip can not be set to localhost or 127.0.0.1
+  server.ip=your_ip
+  server.port=8002
+  
+  #h2db port, path
+  h2.port=50002
+  #h2.path=test
+  
+  monitor.throughput=false
+  #If you want to upload python stop,please set hdfs configs
+  #example hdfs.cluster=hostname:hostIP
+  hdfs.cluster=master:127.0.0.1
+  hdfs.web.url=master:9870
+  checkpoint.path=/piflow/tmp/checkpoint/
+  
+  #unstructured.parse
+  unstructured.parse=false
+  #host can not be set to localhost or 127.0.0.1
+  # if port is not be set, default 8000
+  #unstructured.port=8000
+  #embed models path
+  #embed_models_path=/data/testingStuff/models/
   
 ### 运行PiFlow Web请到如下链接，PiFlow Server 与 PiFlow Web版本要对应：
   - https://github.com/cas-bigdatalab/piflow-web  
