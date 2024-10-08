@@ -125,6 +125,7 @@
         
 - `如何配置config.properties`
      
+```
   spark.master=yarn
   spark.deploy.mode=cluster
   
@@ -162,6 +163,7 @@
   #unstructured.port=8000
   #embed models path
   #embed_models_path=/data/testingStuff/models/
+```
   
 ### 运行PiFlow Web请到如下链接，PiFlow Server 与 PiFlow Web版本要对应：
   - https://github.com/cas-bigdatalab/piflow-web  
