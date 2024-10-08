@@ -1,18 +1,16 @@
-# 大数据流水线系统PiFlow 使用说明书v1.5
-
 # 引言
 
 ## 编写目的
 
-该文档主要用于介绍大数据流水线系统PiFlow 的使用
+该文档主要用于介绍大数据流水线系统πFlow的使用
 
 ## 建设范围
 
-PiFlow server 及PiFlow web的使用说明
+πFlow server 及πFlow web的使用说明
 
 ## 术语
 
--   PiFlow ：大数据流水线系统；
+-   πFlow：大数据流水线系统；
 
 -   Flow：大数据流水线；
 
@@ -36,7 +34,7 @@ PiFlow server 及PiFlow web的使用说明
 
 # 项目概述
 
-大数据流水线系统PiFlow 主要是针对大数据的ETL工具，它具有如下特性：
+大数据流水线系统πFlow主要是针对大数据的ETL工具，它具有如下特性：
 
 -   简单易用
 
