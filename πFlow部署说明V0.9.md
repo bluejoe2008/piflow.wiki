@@ -1,4 +1,4 @@
-# 1.Piflow Server
+# 1.πFlow Server
 
 ## 1.1 环境要求
 
@@ -130,7 +130,7 @@ export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/usr/local/lib64/python3.6/site-packages
 
  
 
-# 2.Piflow Web
+# 2.πFlow Web
 
 ## 1.1 环境要求
 
