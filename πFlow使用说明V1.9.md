@@ -256,13 +256,13 @@ TableShow组件可以按表格形式展示数据。
 
 删除发布
 
-![](https://github.com/cas-bigdatalab/piflow/raw/master/doc/V1.4/png/34-9.png)
+![](https://github.com/cas-bigdatalab/piflow/blob/master/doc/V1.4/png/34-9.png)
 
 #### 3.1.4.11 可视化
 
 -   支持数据可视化
 
-![](https://gitee.com/piper0315/piflow/blob/master/doc/V1.9/vis.png)
+![](https://gitee.com/piper0315/piflow/raw/master/doc/V1.9/vis.png)
 
 -   支持集成可视化工具，可以在运行流水线后查看
 
@@ -474,7 +474,7 @@ List中，包括开始时间、结束时间、进度、状态等。同时可对�
 
 -   支持基础镜像管理功能。用户可以提前构建好组件的基础镜像并上传，然后关联组件即可。
 
-![](https://gitee.com/piper0315/piflow/blob/master/doc/V1.9/base_image.png)
+![](https://gitee.com/piper0315/piflow/raw/master/doc/V1.9/base_image.png)
 
 ### 3.1.11 依赖包管理
 
